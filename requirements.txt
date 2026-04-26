@@ -1,0 +1,23 @@
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+
+# Econometrics
+statsmodels>=0.14
+linearmodels>=5.4
+arch>=6.2
+
+# Data fetch
+yfinance>=0.2.40
+pandas-datareader>=0.10
+fredapi>=0.5
+
+# ML / parallel
+scikit-learn>=1.3
+joblib>=1.3
+tqdm>=4.66
+
+# IO
+pyarrow>=14.0
+openpyxl>=3.1

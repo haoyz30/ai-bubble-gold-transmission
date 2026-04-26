@@ -1,0 +1,30 @@
+# Data files (large or licensed)
+data/*.parquet
+data/*.csv
+data/*.xlsx
+!data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Output
+results/figures/*.png
+results/figures/*.pdf
+*.log
+
+# Latex
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
